@@ -1,6 +1,6 @@
 # Fast Critical Node Detection in Large-Scale Networks
 
-A **production-grade, research-quality** Python implementation of the Critical Node Detection Problem (CNDP) addressing scalability up to **1 million nodes** and temporal/evolving networks.
+A **production-grade, research-quality** Python implementation of the Critical Node Detection Problem (CNDP) addressing scalability up to **1 million nodes** and temporal/evolving network.
 
 ---
 
